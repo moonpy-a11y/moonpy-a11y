@@ -23,7 +23,7 @@ I build practical applications across Google Cloud, Python, JavaScript, TypeScri
 
 ## Projects and repositories
 
-[![Google I/O Game](https://img.shields.io/badge/Google%20I%2FO%20Game-View%20Repository-FBBC04?style=for-the-badge&logo=google&logoColor=black)](https://github.com/moonpy-a11y/hole-in-one-Google-IO-dev-Com)
+[![Google I/O Game](https://img.shields.io/badge/Google%20I%2FO%20Game-View%20Repository-F781BF?style=for-the-badge&logo=google&logoColor=white)](https://github.com/moonpy-a11y/hole-in-one-Google-IO-dev-Com)
 [![SAP Report](https://img.shields.io/badge/SAP%20Report-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/moonpy-a11y/SAP-Product-Base-Portfolio-Report-QBR)
 [![IDE Login Button](https://img.shields.io/badge/IDE%20Login%20Button-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/moonpy-a11y/IDE-LogButton)
 [![Sentiment Analysis](https://img.shields.io/badge/Sentiment%20Analysis-Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://github.com/moonpy-a11y/sentimentAnalysis-with-Python-FlaskApp)
