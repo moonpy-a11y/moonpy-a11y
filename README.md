@@ -12,14 +12,19 @@ I build practical applications across Google Cloud, Python, JavaScript, TypeScri
 
 | Project | About |
 | --- | --- |
-| [![Card OCR Translator](https://img.shields.io/badge/Card%20OCR%20Translator-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/moonpy-a11y/card-ocr-translator) | Production-ready CLI for processing, orienting, and translating study cards with Google Cloud OCR and Translation. |
-| [![Card OCR Android](https://img.shields.io/badge/Card%20OCR%20Android-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://github.com/moonpy-a11y/card-ocr-translator-android) | Mobile version for digitizing and translating mirrored or incorrectly oriented text. |
 | [![AI Agent Dev](https://img.shields.io/badge/AI%20Agent%20Dev-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/moonpy-a11y/agentDev-ai) | Google ADK travel assistant exploring practical AI agent workflows. |
 | [![Gemini Chat](https://img.shields.io/badge/Gemini%20Chat-Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://github.com/moonpy-a11y/ChatApplication-GeminiAPI) | AI-powered chat application deployed with Google Cloud Run and Gemini. |
 | [![Angular Task Manager](https://img.shields.io/badge/Angular%20Task%20Manager-TypeScript-DD0031?style=flat-square&logo=angular&logoColor=white)](https://github.com/moonpy-a11y/angular-task-manager) | Task management application built with Angular and TypeScript. |
 | [![Terraform](https://img.shields.io/badge/Terraform-Infrastructure-844FBA?style=flat-square&logo=terraform&logoColor=white)](https://github.com/moonpy-a11y/tfv01-terraform) | Infrastructure-as-code experiments and Terraform practice. |
 | [![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Python-F7931E?style=flat-square&logo=jupyter&logoColor=white)](https://github.com/moonpy-a11y/ML) | Practical machine learning exercises using scikit-learn. |
 | [![Advent of Code](https://img.shields.io/badge/Advent%20of%20Code-Python-0F0F23?style=flat-square&logo=adventofcode&logoColor=white)](https://github.com/moonpy-a11y/AoC-2025) | Algorithm and puzzle-solving practice from Advent of Code 2025. |
+
+## OCR projects
+
+| Project | About |
+| --- | --- |
+| [![Card OCR Translator](https://img.shields.io/badge/Card%20OCR%20Translator-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/moonpy-a11y/card-ocr-translator) | Production-ready CLI for processing, orienting, and translating study cards with Google Cloud OCR and Translation. |
+| [![Card OCR Android](https://img.shields.io/badge/Card%20OCR%20Android-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://github.com/moonpy-a11y/card-ocr-translator-android) | Native Android app for digitizing and translating mirrored or incorrectly oriented text using Google Cloud Vision and Translation APIs. |
 
 ## Projects and repositories
 
