@@ -67,7 +67,7 @@ I build practical applications across Google Cloud, Python, JavaScript, TypeScri
 | [Sentiment Analysis](https://github.com/moonpy-a11y/sentimentAnalysis-with-Python-FlaskApp) | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) Vision · Storage · Datastore | ![App Engine](https://img.shields.io/badge/App%20Engine-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white) |
 | [Terraform GCP Infrastructure](https://github.com/moonpy-a11y/tfv01-terraform) | ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) Compute · Storage · Run · VPC | ![IaC](https://img.shields.io/badge/IaC-.tf-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Identity](https://img.shields.io/badge/IDENTITY-service%20accounts-EA4335?style=flat-square&logo=googlecloud&logoColor=white) |
 
-<sub>Machine Learning and Advent of Code are notebooks in jupyter environments.</sub>
+<sub>And more coming soon.</sub>
 
 ## GitHub overview
 
