@@ -73,5 +73,5 @@ I build practical applications across Google Cloud, Python, JavaScript, TypeScri
 
 <a href="https://github.com/moonpy-a11y">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=moonpy-a11y&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="920" src="https://raw.githubusercontent.com/moonpy-a11y/moonpy-a11y/main/language-cloud.svg" />
+  <img width="920" src="https://raw.githubusercontent.com/moonpy-a11y/moonpy-a11y/main/language-cloud.svg"/>
 </a>
