@@ -6,7 +6,7 @@
   <text x="460" y="78" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13">By repository language bytes</text>
 
   <text x="460" y="190" text-anchor="middle" fill="#3776AB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="72" font-weight="800">Jupyter</text>
-  <text x="450" y="274" text-anchor="middle" fill="#3776AB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="58" font-weight="800">Python</text>
+  <text x="450" y="274" text-anchor="middle" fill="#F781BF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="58" font-weight="800">Python</text>
 
   <text x="210" y="152" text-anchor="middle" fill="#F7DF1E" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="40" font-weight="700">JavaScript</text>
   <text x="710" y="150" text-anchor="middle" fill="#3178C6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="38" font-weight="700">TypeScript</text>
