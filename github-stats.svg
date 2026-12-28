@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
   <title id="title">GitHub Stats for moonpy-a11y</title>
   <desc id="desc">Repositories, followers, following, and stars</desc>
-  <rect width="495" height="195" rx="24" fill="#1A1B27"/>
   <text x="247.5" y="48" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="27" font-weight="700">GitHub Stats</text>
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" text-anchor="middle">
     <g transform="translate(123.75,118)">
