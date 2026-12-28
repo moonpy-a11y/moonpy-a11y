@@ -72,6 +72,6 @@ I build practical applications across Google Cloud, Python, JavaScript, TypeScri
 ## GitHub overview
 
 <a href="https://github.com/moonpy-a11y">
-  <img height="170" alt="GitHub stats for moonpy-a11y" src="https://github-readme-stats.vercel.app/api?username=moonpy-a11y&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Most used programming languages" src="https://raw.githubusercontent.com/moonpy-a11y/moonpy-a11y/main/language-cloud.svg"/>
+  <img height="170" alt="GitHub stats for moonpy-a11y" src="https://raw.githubusercontent.com/moonpy-a11y/moonpy-a11y/main/github-stats.svg" />
+  <img height="170" alt="Most used programming languages" src="https://raw.githubusercontent.com/moonpy-a11y/moonpy-a11y/main/language-cloud.svg"/> 
 </a>
