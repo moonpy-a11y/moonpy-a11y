@@ -34,6 +34,25 @@ I build practical applications across Google Cloud, Python, JavaScript, TypeScri
 [![Sentiment Analysis](https://img.shields.io/badge/Sentiment%20Analysis-Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://github.com/moonpy-a11y/sentimentAnalysis-with-Python-FlaskApp)
 [![All Repositories](https://img.shields.io/badge/All%20Repositories-45%20and%20Growing-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/moonpy-a11y?tab=repositories)
 
+## Infrastructure & application interfaces
+
+This inventory covers the application repositories linked above and the supporting Terraform project. It reflects manifests and deployment instructions on each repository's `main` branch; absence of a manifest here does not rule out external hosting configuration.
+
+| App or project | Application and build interfaces | Infrastructure and delivery interfaces |
+| --- | --- | --- |
+| [AI Agent Dev](https://github.com/moonpy-a11y/agentDev-ai) | Python agents using Google ADK and Vertex AI Gemini; README documents the ADK Dev UI and `.env` runtime settings. | Python `requirements.txt`; no Dockerfile or deployment manifest found. |
+| [Gemini Chat](https://github.com/moonpy-a11y/ChatApplication-GeminiAPI) | Python Flask web UI with Vertex AI/Gemini. | `Dockerfile` (Python 3.8, port 8080) and `requirements.txt`; documented build/push through Cloud Build and Artifact Registry, then deploy to Cloud Run. No Compose file found. |
+| [Angular Task Manager](https://github.com/moonpy-a11y/angular-task-manager) | Angular 19 with server-side rendering and an Express/Node.js server; PostgreSQL integration. | `package.json` and `angular.json` define Angular CLI and SSR build; README documents Cloud Run and Cloud SQL. No Dockerfile found. |
+| [Card OCR Translator (CLI)](https://github.com/moonpy-a11y/card-ocr-translator) | Python command-line tool using Google Cloud Vision, Translation, and Storage libraries, plus Pillow for image processing. | Python `requirements.txt`; no Dockerfile or deployment manifest found. |
+| [Card OCR Translator (Android)](https://github.com/moonpy-a11y/card-ocr-translator-android) | Native Kotlin app with Jetpack Compose and Material 3; Google Cloud Vision and Translation APIs. | Android Gradle Kotlin DSL build (`build.gradle.kts`); minimum Android API 26. No Dockerfile found. |
+| [Google I/O Hole in One](https://github.com/moonpy-a11y/hole-in-one-Google-IO-dev-Com) | Browser game: React 19, TypeScript, Vite, Three.js/React Three Fiber, and Gemini. Also contains a native Kotlin/Jetpack Compose Android app. | npm scripts and `vite.config.ts` provide dev/build/preview (Vite dev port 3000); Android module uses Gradle. No Dockerfile or deployment manifest found. |
+| [SAP Product Base Portfolio Report](https://github.com/moonpy-a11y/SAP-Product-Base-Portfolio-Report-QBR) | Python report-generation script with JSON configuration/schema and CSV data/report files; no web UI framework detected. | `Scripts/build_report.py` and the JSON/CSV inputs and outputs; no Dockerfile or deployment manifest found. |
+| [IDE Login Button](https://github.com/moonpy-a11y/IDE-LogButton) | TypeScript VS Code extension using VS Code commands/status bar and GitHub CLI; Google/Apple linking can use a separately deployed auth broker. | `package.json` extension/build/test configuration; no Vite, React, Dockerfile, or broker deployment manifest found. |
+| [Sentiment Analysis](https://github.com/moonpy-a11y/sentimentAnalysis-with-Python-FlaskApp) | Python Flask image-upload web app using Google Cloud Vision, Storage, and Datastore. | App Engine Flexible `app.yaml` (Python 3.12, Gunicorn) and `requirements.txt`; no Dockerfile found. |
+| [Terraform GCP Infrastructure](https://github.com/moonpy-a11y/tfv01-terraform) | Infrastructure project, not a user-facing app. | Terraform `.tf` configuration for Compute Engine, Cloud Storage, Cloud Run, VPC networking/serverless access, and service accounts. |
+
+The Machine Learning and Advent of Code repositories are notebook/practice projects rather than deployed applications, so they are not included in the deployment inventory.
+
 ## Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
