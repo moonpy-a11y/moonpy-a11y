@@ -34,25 +34,6 @@ I build practical applications across Google Cloud, Python, JavaScript, TypeScri
 [![Sentiment Analysis](https://img.shields.io/badge/Sentiment%20Analysis-Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://github.com/moonpy-a11y/sentimentAnalysis-with-Python-FlaskApp)
 [![All Repositories](https://img.shields.io/badge/All%20Repositories-45%20and%20Growing-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/moonpy-a11y?tab=repositories)
 
-## Infrastructure & application interfaces
-
-This inventory covers the application repositories linked above and the supporting Terraform project. It reflects manifests and deployment instructions on each repository's `main` branch; absence of a manifest here does not rule out external hosting configuration.
-
-| App or project | Application and build interfaces | Infrastructure and delivery interfaces |
-| --- | --- | --- |
-| [AI Agent Dev](https://github.com/moonpy-a11y/agentDev-ai) | Python agents using Google ADK and Vertex AI Gemini; README documents the ADK Dev UI and `.env` runtime settings. | Python `requirements.txt`; no Dockerfile or deployment manifest found. |
-| [Gemini Chat](https://github.com/moonpy-a11y/ChatApplication-GeminiAPI) | Python Flask web UI with Vertex AI/Gemini. | `Dockerfile` (Python 3.8, port 8080) and `requirements.txt`; documented build/push through Cloud Build and Artifact Registry, then deploy to Cloud Run. No Compose file found. |
-| [Angular Task Manager](https://github.com/moonpy-a11y/angular-task-manager) | Angular 19 with server-side rendering and an Express/Node.js server; PostgreSQL integration. | `package.json` and `angular.json` define Angular CLI and SSR build; README documents Cloud Run and Cloud SQL. No Dockerfile found. |
-| [Card OCR Translator (CLI)](https://github.com/moonpy-a11y/card-ocr-translator) | Python command-line tool using Google Cloud Vision, Translation, and Storage libraries, plus Pillow for image processing. | Python `requirements.txt`; no Dockerfile or deployment manifest found. |
-| [Card OCR Translator (Android)](https://github.com/moonpy-a11y/card-ocr-translator-android) | Native Kotlin app with Jetpack Compose and Material 3; Google Cloud Vision and Translation APIs. | Android Gradle Kotlin DSL build (`build.gradle.kts`); minimum Android API 26. No Dockerfile found. |
-| [Google I/O Hole in One](https://github.com/moonpy-a11y/hole-in-one-Google-IO-dev-Com) | Browser game: React 19, TypeScript, Vite, Three.js/React Three Fiber, and Gemini. Also contains a native Kotlin/Jetpack Compose Android app. | npm scripts and `vite.config.ts` provide dev/build/preview (Vite dev port 3000); Android module uses Gradle. No Dockerfile or deployment manifest found. |
-| [SAP Product Base Portfolio Report](https://github.com/moonpy-a11y/SAP-Product-Base-Portfolio-Report-QBR) | Python report-generation script with JSON configuration/schema and CSV data/report files; no web UI framework detected. | `Scripts/build_report.py` and the JSON/CSV inputs and outputs; no Dockerfile or deployment manifest found. |
-| [IDE Login Button](https://github.com/moonpy-a11y/IDE-LogButton) | TypeScript VS Code extension using VS Code commands/status bar and GitHub CLI; Google/Apple linking can use a separately deployed auth broker. | `package.json` extension/build/test configuration; no Vite, React, Dockerfile, or broker deployment manifest found. |
-| [Sentiment Analysis](https://github.com/moonpy-a11y/sentimentAnalysis-with-Python-FlaskApp) | Python Flask image-upload web app using Google Cloud Vision, Storage, and Datastore. | App Engine Flexible `app.yaml` (Python 3.12, Gunicorn) and `requirements.txt`; no Dockerfile found. |
-| [Terraform GCP Infrastructure](https://github.com/moonpy-a11y/tfv01-terraform) | Infrastructure project, not a user-facing app. | Terraform `.tf` configuration for Compute Engine, Cloud Storage, Cloud Run, VPC networking/serverless access, and service accounts. |
-
-The Machine Learning and Advent of Code repositories are notebook/practice projects rather than deployed applications, so they are not included in the deployment inventory.
-
 ## Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -63,6 +44,30 @@ The Machine Learning and Advent of Code repositories are notebook/practice proje
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+## Infrastructure & application interfaces
+
+> Inventory of the application repositories above and the supporting Terraform project, based on manifests and deployment instructions in each repository's `main` branch.
+
+| `10` repositories mapped | `5` build systems | `3` deployment paths |
+| :---: | :---: | :---: |
+| **Applications & extensions** | **Containers & package tools** | **Cloud & infrastructure** |
+| Python · JavaScript · TypeScript · Kotlin | Docker · npm · Gradle · Angular CLI · pip | Cloud Run · App Engine · Terraform |
+
+| Project | Application interface | Build & delivery |
+| --- | --- | --- |
+| [AI Agent Dev](https://github.com/moonpy-a11y/agentDev-ai) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) Google ADK · ADK Dev UI | ![Build](https://img.shields.io/badge/BUILD-requirements.txt-3776AB?style=flat-square) ![Manifest](https://img.shields.io/badge/MANIFEST-none-64748B?style=flat-square) |
+| [Gemini Chat](https://github.com/moonpy-a11y/ChatApplication-GeminiAPI) | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) Vertex AI · Gemini | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white) |
+| [Angular Task Manager](https://github.com/moonpy-a11y/angular-task-manager) | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) SSR · Express · PostgreSQL | ![Angular CLI](https://img.shields.io/badge/Angular%20CLI-DD0031?style=flat-square&logo=angular&logoColor=white) ![Cloud SQL](https://img.shields.io/badge/Cloud%20SQL-4285F4?style=flat-square&logo=googlecloud&logoColor=white) |
+| [Card OCR CLI](https://github.com/moonpy-a11y/card-ocr-translator) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) Vision · Translation · Storage | ![Build](https://img.shields.io/badge/BUILD-requirements.txt-3776AB?style=flat-square) ![Manifest](https://img.shields.io/badge/MANIFEST-none-64748B?style=flat-square) |
+| [Card OCR Android](https://github.com/moonpy-a11y/card-ocr-translator-android) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) Compose · Material 3 · API 26+ | ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) |
+| [Google I/O Hole in One](https://github.com/moonpy-a11y/hole-in-one-Google-IO-dev-Com) | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) Three.js · Gemini · Kotlin app | ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) |
+| [SAP Portfolio Report](https://github.com/moonpy-a11y/SAP-Product-Base-Portfolio-Report-QBR) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) CLI report · JSON · CSV | ![Script](https://img.shields.io/badge/RUN-build_report.py-3776AB?style=flat-square) ![Manifest](https://img.shields.io/badge/MANIFEST-none-64748B?style=flat-square) |
+| [IDE Login Button](https://github.com/moonpy-a11y/IDE-LogButton) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) VS Code extension · GitHub CLI | ![Package](https://img.shields.io/badge/PACKAGE-package.json-3178C6?style=flat-square) ![Broker](https://img.shields.io/badge/BROKER-external-64748B?style=flat-square) |
+| [Sentiment Analysis](https://github.com/moonpy-a11y/sentimentAnalysis-with-Python-FlaskApp) | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) Vision · Storage · Datastore | ![App Engine](https://img.shields.io/badge/App%20Engine-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white) |
+| [Terraform GCP Infrastructure](https://github.com/moonpy-a11y/tfv01-terraform) | ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) Compute · Storage · Run · VPC | ![IaC](https://img.shields.io/badge/IaC-.tf-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Identity](https://img.shields.io/badge/IDENTITY-service%20accounts-EA4335?style=flat-square&logo=googlecloud&logoColor=white) |
+
+<sub>Machine Learning and Advent of Code are notebook/practice projects and are outside the deployment inventory.</sub>
 
 ## GitHub overview
 
