@@ -73,9 +73,9 @@ I build practical applications across Google Cloud, Python, JavaScript, TypeScri
 
 <p align="center">
   <a href="https://github.com/moonpy-a11y">
-    <img height="170" alt="GitHub stats for moonpy-a11y" src="./github-stats.svg" />
+    <img height="210" alt="GitHub overview: active profile with 45 repositories, 20 followers, 32 following, and 0 stars" src="./github-stats.svg" />
   </a>
   <a href="https://github.com/moonpy-a11y?tab=repositories">
-    <img height="200" alt="Most used programming languages" src="./language-cloud.svg" />
+    <img height="420" alt="High-contrast word cloud of most used programming languages" src="./language-cloud.svg" />
   </a>
 </p>
