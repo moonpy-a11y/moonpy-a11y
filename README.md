@@ -1,6 +1,6 @@
 # Hi, I'm Mondy (Moon Py) <a href="https://www.moonpyportfolio.com/"><img src="https://img.shields.io/badge/Portfolio-Moon%20Py-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" align="right" /></a>
 
-**AI, cloud, full-stack, and mobile development** from Mexico.
+**AI, cloud, full-stack, web and mobile development** from Mexico.
 
 I build practical applications across Google Cloud, Python, JavaScript, TypeScript, Kotlin, and Terraform.
 
